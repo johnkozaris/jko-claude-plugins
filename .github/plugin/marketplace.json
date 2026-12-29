@@ -27,7 +27,7 @@
       "name": "code-cleanup",
       "source": "./plugins/code-cleanup",
       "description": "Evidence-first cleanup of agent trajectory residue, dead islands, split-brain authority, stale dependencies, and unnecessary code across repositories",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "category": "development",
       "tags": [
         "cleanup",

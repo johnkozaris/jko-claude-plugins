@@ -36,6 +36,28 @@ Tests, helpers, and comments inside a dead island do not prove that it is alive.
 Zoom out until the product responsibility is clear, then be willing to delete
 the whole obsolete responsibility rather than only its obvious leaves.
 
+Cut hard:
+
+- Aim for the code today's product would have if it were written from scratch.
+  Ignore the size of the diff.
+- Delete before you improve. Never polish, optimize, or test code that should
+  not exist.
+- When something goes, everything that serves it goes: tests, fixtures, flags,
+  settings, assets, docs, and agent instructions. Stale docs make the next agent
+  rebuild it.
+- Move the last callers to the new path and delete the old one in the same
+  change. Leave no alias, shim, stub, or "removed" comment.
+- Merge near-copies into one path. Turn their differences into data or
+  arguments.
+- Inline wrappers that only forward, helpers with one caller, interfaces with
+  one implementation, and options that never vary.
+- Trust internal code. Strip checks for impossible states, repeated validation,
+  fallbacks that never run, and catch blocks that hide failures.
+- Derive state instead of syncing it. Use what the language, the repository, or
+  an installed package already provides.
+- Go again. Each deletion exposes more dead code. If you never have to put
+  anything back, you are not cutting enough.
+
 When relevant, briefly check compatibility, dependency provenance, concurrent
 work, runtime evidence, and UI intent without turning them into a checklist.
 
