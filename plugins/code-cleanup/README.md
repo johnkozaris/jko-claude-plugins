@@ -11,19 +11,6 @@ Claude Code exposes the installed plugin skill as
 `/code-cleanup:code-cleanup`. In Copilot CLI, ask Copilot to use the
 `/code-cleanup` skill.
 
-For exhaustive reviews, the command can use the bundled hash-bound inventory:
-
-```bash
-python3 "${CLAUDE_PLUGIN_ROOT}/scripts/code-cleanup-audit.py" init \
-  --repo . --ledger .code-cleanup/audit.tsv
-
-python3 "${CLAUDE_PLUGIN_ROOT}/scripts/code-cleanup-audit.py" check \
-  --repo . --ledger .code-cleanup/audit.tsv --require-resolved
-```
-
-The ledger proves that every file was considered and that evidence still
-matches the reviewed bytes. It does not decide whether a file is live.
-
 ## Skill
 
 The `code-cleanup` skill guides product-wide semantic cleanup without imposing a
