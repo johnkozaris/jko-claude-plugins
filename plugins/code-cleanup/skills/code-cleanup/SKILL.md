@@ -4,13 +4,13 @@ description: >-
   This skill should be used when the user asks to clean up or simplify a
   codebase; find dead code, dead features, orphaned files, stale configuration,
   or unused dependencies; detect duplicate or split-brain implementations,
-  authorities, caches, parsers, validation, or lifecycles; finish a partial
-  migration; remove speculative abstractions or misleading comments; or perform
-  an exhaustive every-file cleanup audit. Also trigger when cleaning
-  AI-generated code, agent trajectory residue, hallucinated dependencies, or a
-  passing patch that is larger than the behavior requires. Not for
-  formatting-only cleanup, feature development, or a generic code review with
-  no cleanup intent.
+  authorities, caches, parsers, validation, or lifecycles; untangle spaghetti or
+  poorly organized code and dependency flows; finish a partial migration; remove
+  speculative abstractions and misleading or redundant comments; or perform an
+  exhaustive every-file cleanup audit. Also trigger when cleaning AI-generated
+  code, agent trajectory residue, hallucinated dependencies, or a passing patch
+  that is larger than the behavior requires. Not for formatting-only cleanup,
+  feature development, or a generic code review with no cleanup intent.
 ---
 
 # Code Cleanup
@@ -23,6 +23,22 @@ Review every relevant file in that product boundary, including cooperating
 repositories. Dead code often sits outside recent changes. Follow features
 through construction, state, persistence, protocols, deployment, recovery,
 tests, settings, assets, scripts, and documentation.
+
+Remove split-brain code paths: parallel implementations that have no valid
+reason to be split.
+
+Scan for spaghetti or poorly organized code. Step back and target a clean
+architecture for the whole system, with clean system design and clean dependency
+flows. We also want clean low-level code design and clean, well-organized code
+lifecycle paths.
+
+Dead code can exist in islands. Unit tests or other testing can keep an island
+alive. Other code can keep it alive in a circle, and that code should be cleaned
+too. These islands can appear active. Take a step back to understand them and
+clean them.
+
+Unused modules and packages are also part of cleanup. So are comments that just
+describe the code again. They are useless and add bloat. Remove them.
 
 Look beyond unused symbols. Find code that compiles, runs, or passes tests but
 no longer helps the product; complete dead feature islands whose members keep

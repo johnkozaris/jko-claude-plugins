@@ -1,7 +1,7 @@
 {
   "name": "code-cleanup",
   "description": "Evidence-first cleanup of agent trajectory residue, dead islands, split-brain authority, stale dependencies, and unnecessary code across repositories",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "license": "MIT",
   "author": {
     "name": "John Kozaris"
