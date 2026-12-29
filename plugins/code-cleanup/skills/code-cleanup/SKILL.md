@@ -42,9 +42,9 @@ Cut hard:
   Ignore the size of the diff.
 - Delete before you improve. Never polish, optimize, or test code that should
   not exist.
-- When something goes, everything that serves it goes: tests, fixtures, flags,
-  settings, assets, docs, and agent instructions. Stale docs make the next agent
-  rebuild it.
+- When something goes, everything in git that serves it goes: code, tests,
+  fixtures, flags, settings, docs, and agent instructions. Stored user data and
+  files outside git stay. Stale docs make the next agent rebuild the feature.
 - Move the last callers to the new path and delete the old one in the same
   change. Leave no alias, shim, stub, or "removed" comment.
 - Merge near-copies into one path. Turn their differences into data or
