@@ -4,8 +4,8 @@
     "name": "John Kozaris"
   },
   "metadata": {
-    "description": "Focused multi-CLI plugins for code cleanup, architecture, platform guidance, and API, UI, and runtime validation",
-    "version": "3.0.0"
+    "description": "Focused multi-CLI plugins for code and machine cleanup, architecture, platform guidance, and API, UI, and runtime validation",
+    "version": "3.1.0"
   },
   "plugins": [
     {
@@ -37,6 +37,23 @@
         "dependencies",
         "architecture",
         "simplification",
+        "maintenance"
+      ]
+    },
+    {
+      "name": "machine-cleanup",
+      "source": "./plugins/machine-cleanup",
+      "description": "Discovery-first audit and approved cleanup of a developer machine's disk, memory, swap and processes, including coding-agent caches, build artifacts, toolchains and local AI models",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": [
+        "cleanup",
+        "disk-space",
+        "memory",
+        "swap",
+        "macos",
+        "linux",
+        "coding-agents",
         "maintenance"
       ]
     },

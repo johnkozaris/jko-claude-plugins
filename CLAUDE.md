@@ -11,6 +11,7 @@ myClaudeSkills/
 ├── plugins/
 │   ├── backend-architecture/           # Small cross-stack architecture guide
 │   ├── code-cleanup/                  # Evidence-first dead-island and split-brain cleanup
+│   ├── machine-cleanup/               # Discovery-first disk, memory and swap audit for dev machines
 │   ├── swiftui/                       # SwiftUI-specific judgment
 │   ├── esp32-cpp/                     # ESP32 hardware/runtime judgment
 │   ├── backend-validator/             # Token acquisition + HTTP/WS validation (hurl, oauth2c, websocat)

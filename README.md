@@ -2,8 +2,8 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
-  <img src="https://img.shields.io/badge/plugins-9-orange" alt="Plugins: 9">
-  <img src="https://img.shields.io/badge/skills-13-green" alt="Skills: 13">
+  <img src="https://img.shields.io/badge/plugins-10-orange" alt="Plugins: 10">
+  <img src="https://img.shields.io/badge/skills-14-green" alt="Skills: 14">
 </p>
 
 Focused plugins and skills for Claude Code, GitHub Copilot CLI, Codex CLI, and
@@ -25,6 +25,7 @@ provide thin explicit workflows rather than duplicating their primary skill.
 |---|---|:---:|---|
 | **[backend-architecture](plugins/backend-architecture/)** | `backend-architecture` | 0 | Small cross-stack guide for consequential production architecture decisions |
 | **[code-cleanup](plugins/code-cleanup/)** | `code-cleanup` | 0 | Removes agent trajectory residue, dead islands, split-brain authority, and stale dependencies |
+| **[machine-cleanup](plugins/machine-cleanup/)** | `clean-whole-machine` | 0 | Audits a Mac or Linux dev machine's disk, memory, swap and processes, then cleans only what you approve |
 | **[swiftui](plugins/swiftui/)** | `swiftui-expert` | 0 | SwiftUI-specific state, lifecycle, platform, accessibility, and architecture judgment |
 | **[esp32-cpp](plugins/esp32-cpp/)** | `esp32-expert` | 0 | ESP32 hardware, FreeRTOS, memory, peripheral, and field-failure judgment |
 | **[backend-validator](plugins/backend-validator/)** | `validate-api` | 2 | Authenticated HTTP and WebSocket validation with Hurl, websocat, and oauth2c |

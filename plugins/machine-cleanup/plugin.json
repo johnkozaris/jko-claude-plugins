@@ -1,0 +1,23 @@
+{
+  "name": "machine-cleanup",
+  "description": "Discovery-first audit and approved cleanup of a developer machine's disk, memory, swap and processes, including coding-agent caches, build artifacts, toolchains and local AI models",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "John Kozaris"
+  },
+  "homepage": "https://github.com/johnkozaris/jko-claude-plugins",
+  "repository": "https://github.com/johnkozaris/jko-claude-plugins",
+  "keywords": [
+    "cleanup",
+    "disk-space",
+    "memory",
+    "swap",
+    "macos",
+    "linux",
+    "coding-agents",
+    "caches",
+    "maintenance"
+  ],
+  "skills": "./skills"
+}
